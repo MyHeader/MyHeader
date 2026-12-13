@@ -12,7 +12,6 @@ Este projeto usa **Python 3.12** (testado com a versão **3.12.3**).
 
 - **Python 3.12** (com `pip`)
 - **ExifTool** (binário em Perl) — obrigatório para a leitura dos metadados
-- `git` (opcional, apenas para clonar o repositório)
 
 > Importante: o `PyExifTool` é apenas um *wrapper* em Python. Ele **não** extrai metadados sozinho; é preciso ter o binário `exiftool` instalado no sistema.
 
