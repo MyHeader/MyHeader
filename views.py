@@ -1,6 +1,7 @@
 from main import app
 from flask import render_template
 
+
 # rotas
 
 @app.route("/")
@@ -13,3 +14,8 @@ def jpegpage():
 @app.route("/mp3")
 def mp3page():
         return "<p>Pagina para o MP3</p>"
+
+# @app.route("/upload", methods=['POST'])
+#def upload_file(){
+#        return "upload"
+#}
